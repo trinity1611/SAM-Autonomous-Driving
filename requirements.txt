@@ -1,0 +1,10 @@
+torch>=2.0.0
+numpy
+matplotlib
+opencv-python
+nuscenes-devkit
+pyquaternion
+# For SAM 1
+segment-anything
+# For SAM 2 (User must clone manually usually, but you can link repo)
+git+https://github.com/facebookresearch/segment-anything-2.git

@@ -1,0 +1,16 @@
+# Ignore Datasets
+archive/
+data/
+*.h5
+
+# Ignore Model Weights
+checkpoints/
+*.pth
+*.pt
+
+# Ignore System Files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
